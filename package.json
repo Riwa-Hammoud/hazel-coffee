@@ -1,0 +1,16 @@
+{
+  "name": "deploy-demo",
+  "version": "1.0.0",
+  "description": "Hazel Coffee website",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
