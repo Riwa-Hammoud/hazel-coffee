@@ -3,7 +3,7 @@
 # They must also be open in the Oracle console (VCN security list).
 set -euo pipefail
 
-for port in 80 8080; do
+for port in 80 443 8080; do
   if sudo iptables -C INPUT -p tcp --dport "$port" -m state --state NEW -j ACCEPT 2>/dev/null; then
     echo "Port $port already open"
     continue
