@@ -108,7 +108,7 @@ a { color: inherit; }
 .split-offer p { max-width: 400px; margin: 24px 0 30px; font-size: 12px; line-height: 1.9; color: var(--text); }
 
 /* ---------- Morning happy hour / drinks ---------- */
-.morning { position: relative; padding: 76px 0 96px; background: var(--cream); }
+.morning { position: relative; padding: 96px 0; background: var(--cream); }
 .morning .wrap { display: grid; grid-template-columns: minmax(0, 348px) minmax(0, 1fr); column-gap: 46px; align-items: start; }
 .kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12px; font-weight: 500; color: var(--gold); }
 .kicker svg { width: 32px; height: 22px; fill: var(--gold); }
