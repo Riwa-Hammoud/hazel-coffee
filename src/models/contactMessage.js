@@ -1,8 +1,8 @@
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-const NAME_MAX_LENGTH = 80;
+const NAME_MAX_LENGTH = 100;
 const EMAIL_MAX_LENGTH = 120;
-const MESSAGE_MIN_LENGTH = 5;
+const MESSAGE_MIN_LENGTH = 2;
 const MESSAGE_MAX_LENGTH = 1500;
 
 const toText = (value) => String(value ?? '');
