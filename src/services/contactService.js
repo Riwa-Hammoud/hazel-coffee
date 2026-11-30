@@ -5,7 +5,7 @@ const RateLimiter = require('../utils/rateLimiter');
 const mailService = require('./mailService');
 
 // Hidden form field that real visitors never fill in.
-const HONEYPOT_FIELD = 'website';
+const HONEYPOT_FIELD = 'company_website';
 
 const limiter = new RateLimiter(config.rateLimit);
 
