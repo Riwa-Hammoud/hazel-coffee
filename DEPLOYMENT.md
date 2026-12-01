@@ -94,6 +94,7 @@ git checkout stage-5
 
 - `deploy/nginx.http.conf`: `server_name`
 - `deploy/nginx.conf`: both `server_name` lines and both `ssl_certificate` / `ssl_certificate_key` paths
+- `public/index.html`: the four `https://hazel.quick-site.net/...` links (`canonical`, `og:url`, `og:image`, `twitter:image`). They must be absolute and use your domain, or the link preview in WhatsApp has no image
 
 Then:
 
@@ -115,6 +116,8 @@ docker compose up -d --force-recreate
 ```
 
 Open `https://yourdomain.com`. The `certbot` container renews the certificate automatically.
+
+WhatsApp caches link previews. If you shared the link before the change, test with a new link such as `https://yourdomain.com/?v=2`.
 
 ## Start over
 
