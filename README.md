@@ -42,6 +42,7 @@ Check out a tag to jump to a known state, for example `git checkout stage-2`.
 | `stage-0` | the app, no Docker |
 | `stage-1` | + `Dockerfile`, `docker-compose.yml`, `.dockerignore` |
 | `stage-2` | + `scripts/reset-server.sh` and this README |
-| `stage-3` | same code as `stage-2` (DNS is not code) |
 | `stage-4` | + Nginx container on port 80 (`deploy/nginx.conf`) |
 | `stage-5` | + HTTPS: `certbot` container and `deploy/nginx.http.conf` |
+
+There is no `stage-3`: that step is the DNS record, which is not code, so it uses the `stage-2` code.
