@@ -35,14 +35,15 @@ Open http://localhost:3000. Health check: http://localhost:3000/health
 
 ## Stages
 
-Check out a tag to jump to a known state, for example `git checkout stage-2`.
+Check out a tag to jump to a known state, for example `git checkout stage-1`.
+`README.md` and `scripts/reset-server.sh` are in every stage.
 
 | Tag | Contents |
 | --- | --- |
 | `stage-0` | the app, no Docker |
 | `stage-1` | + `Dockerfile`, `docker-compose.yml`, `.dockerignore` |
-| `stage-2` | + `scripts/reset-server.sh` and this README |
 | `stage-4` | + Nginx container on port 80 (`deploy/nginx.conf`) |
 | `stage-5` | + HTTPS: `certbot` container and `deploy/nginx.http.conf` |
 
-There is no `stage-3`: that step is the DNS record, which is not code, so it uses the `stage-2` code.
+There is no `stage-2` or `stage-3`: deploying to the server and adding the DNS record
+need no code change, so they use the `stage-1` code.

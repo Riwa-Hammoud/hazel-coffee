@@ -39,4 +39,4 @@ cd "$HOME" && rm -f "$HOME/.env" && rm -rf "$APP_DIR"
 
 echo "Server reset: containers, images, volumes, certificates, ~/.env and ~/hazel-coffee removed."
 echo "Docker and its build cache were kept. If your shell was inside ~/hazel-coffee, run: cd ~"
-echo "Next: git clone --branch stage-2 https://github.com/Riwa-Hammoud/hazel-coffee.git"
+echo "Next: git clone --branch stage-1 https://github.com/Riwa-Hammoud/hazel-coffee.git"
