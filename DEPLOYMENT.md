@@ -33,19 +33,14 @@ docker compose down       # to stop
 
 ## Stage 2: your own server
 
-You need a VPS (Ubuntu) with a **public IP**, and an SSH key pair. Keep the private key in `~/.ssh/`.
+You need any Ubuntu server you can reach over SSH: a VPS, a cloud VM, or a machine of your own. It must have a **public IP** and an SSH key pair.
 
-**Ports:** open **22, 80, 443 and 8080** in your provider's firewall / security rules. On Oracle Cloud also open them inside the VM:
-
-```bash
-sudo iptables -I INPUT 1 -p tcp -m multiport --dports 80,443,8080 -j ACCEPT
-sudo apt install -y iptables-persistent && sudo netfilter-persistent save
-```
+**Ports:** make sure **22, 80, 443 and 8080** are open, both in your provider's network/firewall rules and in the server's own firewall (for example `sudo ufw allow 80,443,8080/tcp`, or the equivalent `iptables` rules).
 
 Connect:
 
 ```bash
-ssh -i ~/.ssh/demo.key ubuntu@<SERVER_IP>
+ssh -i ~/.ssh/<your-key> <USER>@<SERVER_IP>
 ```
 
 **First time on the server only:** install Git, Docker and Docker Compose.
